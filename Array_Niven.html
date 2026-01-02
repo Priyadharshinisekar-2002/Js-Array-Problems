@@ -1,0 +1,21 @@
+<script>
+    var arr=[245,9,126,456,12]
+    for(var i=0;i<arr.length;i++)
+{
+    num=arr[i];
+    sum=0
+    while(num>0)
+{
+    rem=num%10
+    sum=sum+rem
+    num=parseInt(num/10)
+}
+if(num%sum==0)
+{
+    document.writeln((i+1)+sum+" Niven Number<br>")
+}
+else{
+    document.writeln(sum+" Not Niven Number<br>")
+}
+}
+</script>

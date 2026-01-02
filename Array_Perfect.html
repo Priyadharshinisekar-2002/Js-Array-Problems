@@ -1,0 +1,22 @@
+<script>
+    var a=[6,46,67,34]
+    for(var i=0;i<a.length;i++)
+{
+    var num=a[i]
+    var sum=0
+    for(var j=0;j<num;j++)
+  {
+    if(num%j==0)
+   {
+    sum=sum+j
+   }
+  }
+if(sum==num)
+{
+    document.writeln(num+" Perfect Number<br>")
+}
+else{
+    document.write(num+ " Not Perfect Number<br>")
+}
+}
+</script>

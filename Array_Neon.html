@@ -1,0 +1,22 @@
+<script>
+    var arr=[2,9,16]
+    for(var i=1;i<arr.length;i++)
+{
+    num=arr[i]
+    sum=0
+    sq=num*num
+    while(sq>0)
+{
+    rem=sq%10
+    sum=sum+rem
+    sq=parseInt(sq/10)
+}
+if(sum==num)
+{
+    document.writeln(sum+"  Neon Number<br>")
+}
+else{
+    document.writeln(sum+"  Not Neon<br>")
+}
+}
+</script>
